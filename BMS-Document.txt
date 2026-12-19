@@ -75,7 +75,7 @@ sudo apt update
 
 1.3.1. Install AWS CLI (to interact with AWS Account)
 curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
-sudo apt install unzip
+sudo apt install unzip curl -y
 unzip awscliv2.zip
 sudo ./aws/install
 aws configure
