@@ -117,10 +117,10 @@ Goto EKS Console and verify the cluster.
 
 (b)
 eksctl utils associate-iam-oidc-provider \
-    --region us-east-1 \
+    --region ap-southeast-2 \
     --cluster kastro-eks \
     --approve
-
+	
 The above command is crucial when setting up an EKS cluster because it enables IAM roles for service accounts (IRSA)
 Amazon EKS uses OpenID Connect (OIDC) to authenticate Kubernetes service accounts with IAM roles.
 Associating the IAM OIDC provider allows Kubernetes workloads (Pods) running in the cluster to assume IAM roles securely.
