@@ -131,7 +131,7 @@ pipeline {
                     Build Status: ${currentBuild.currentResult}<br/>
                     URL: ${env.BUILD_URL}<br/>
                 """,
-                to: 'bholokams@gmail.com',
+                to: 'sekharb1242@gmail.com',
                 attachmentsPattern: 'trivyfs.txt'
             )
         }
