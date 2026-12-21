@@ -120,19 +120,20 @@ pipeline {
         }
     }
 
-    post {
-    always {
-        emailext(
-            attachLog: true,
-            subject: "${currentBuild.currentResult}",
-            body: """
-                Project: ${env.JOB_NAME}<br/>
-                Build Number: ${env.BUILD_NUMBER}<br/>
-                Build Status: ${currentBuild.currentResult}<br/>
-                URL: ${env.BUILD_URL}<br/>
-            """,
-            to: 'bholokams@gmail.com',
-            attachmentsPattern: 'trivyfs.txt'
-        )
+        post {
+        always {
+            emailext(
+                attachLog: true,
+                subject: "${currentBuild.currentResult}",
+                body: """
+                    Project: ${env.JOB_NAME}<br/>
+                    Build Number: ${env.BUILD_NUMBER}<br/>
+                    Build Status: ${currentBuild.currentResult}<br/>
+                    URL: ${env.BUILD_URL}<br/>
+                """,
+                to: 'bholokams@gmail.com',
+                attachmentsPattern: 'trivyfs.txt'
+            )
+        }
     }
 }
