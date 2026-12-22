@@ -11,7 +11,7 @@ pipeline {
     environment {
         SCANNER_HOME = tool 'sonar-scanner'
         DOCKER_IMAGE = 'sekharb1242/bms:latest'
-        EKS_CLUSTER_NAME = 'bms-eks'
+        EKS_CLUSTER_NAME = 'bms-eks1'
         AWS_REGION = 'ap-southeast-2'
     }
 
